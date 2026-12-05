@@ -1,5 +1,5 @@
 # Ex07 Smiley Drawing using HTML5 Canvas
-## Date:
+## Date:05-12-2026
 ## AIM:
 To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
 ## DESIGN STEPS:
@@ -22,11 +22,69 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+```
+draw.html:
 
+<html>
+<head>
+    <title>Smiley Face</title>
+    <link rel="stylesheet" href="draw.css">
+</head>
+<body>
+    <canvas id="myCanvas" width="300" height="350"></canvas>
+    <script src="draw.js"></script>
+</body>
+</html>
+
+draw.css:
+
+body 
+{
+    text-align: center;
+   
+}
+canvas 
+{
+    background-color: white;
+    border: 1px solid black;
+}
+
+
+draw.js:
+
+var c = document.getElementById("myCanvas");
+var ctx = c.getContext("2d");
+ctx.beginPath();
+ctx.arc(150, 140, 120, 0, 2 * Math.PI);
+ctx.fillStyle = "orangered";
+ctx.fill();
+ctx.beginPath();
+ctx.arc(110, 130, 14, 0, 2 * Math.PI);
+ctx.fillStyle = "black";
+ctx.fill();
+ctx.beginPath();
+ctx.arc(190, 130, 14, 0, 2 * Math.PI);
+ctx.fill();
+ctx.strokeStyle = "black";
+ctx.lineWidth = 10;
+ctx.beginPath();
+ctx.moveTo(80, 90);
+ctx.lineTo(135, 115);
+ctx.moveTo(220, 90);
+ctx.lineTo(165, 115);
+ctx.stroke();
+ctx.beginPath();
+ctx.arc(150, 215, 45, 1.15 * Math.PI, 1.85 * Math.PI);
+ctx.stroke();
+ctx.font = "bold 18px Arial";
+ctx.textAlign = "center";
+ctx.fillText("KIRUSH J - (26018924)", 150, 290);
+
+```
 
 
 ## OUTPUT
-
+![alt text](<Screenshot 2026-12-05 200732.png>)
 
 
 ## RESULT
